@@ -1,0 +1,91 @@
+body {
+    font-family: sans-serif;
+}
+
+header{
+    padding: 45px 10px 45px 15px;
+    background-image: linear-gradient(to right, LightSeaGreen, #FFFFFF, #4169E1);
+}
+
+.link-header{
+    text-decoration: none;
+    background-color: rgb(251, 255, 0);
+    padding: 20px;
+    font-size: 25px;
+    border-radius: 10px;
+    color: Black;
+}
+
+.link-header:hover{
+    background-image: linear-gradient(Blue,White,Lime);
+    box-shadow: 0 10px 10px 0 navy;
+}
+
+h1{
+    text-align: center;
+    font-size: 76px;
+    text-shadow: 0 10px 5px blue;
+    color: Red;
+}
+
+p {
+    font-size: 25px;
+    margin-left: 65px;
+}
+
+p:hover{
+    font-size: 30px;
+    border: 3px solid LawnGreen;
+    text-shadow: 0 10px 5px Black;
+    
+}
+
+.text-big{
+    font-size: 48px;
+    margin-left: 65px;
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+}
+
+nav a {
+    text-decoration: none;
+    font-size: 20px;
+    color: blueviolet;
+    margin: 30px;
+    padding: 10px;
+    border-radius: 15px;
+    background-color: lightblue;
+}
+
+nav a:hover{
+    background-image: linear-gradient(White,lightblue);
+    box-shadow: 0 10px 5px 0 navy, 0 20px 5px 0 mediumaquamarine;
+    transition: all 0.5s linear;
+}
+
+ol{
+    font-size: 24px;
+    margin-left: 60px;
+}
+
+li{
+    margin-bottom: 20px;
+}
+
+h2{
+    color: #006363;
+    font-size: 64px;
+    margin-left: 60px;
+}
+
+.link-text{
+    font-size: 25px;
+}
+
+.link-text:hover{
+    color: rgb(255, 0, 0);
+    text-shadow: 0 10px 5px blue;
+}
